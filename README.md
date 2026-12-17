@@ -22,3 +22,7 @@ counts, and the beat-by-beat critique.
 python3 main.py        # writes /output/entry.txt
 python3 -m unittest discover -s tests -v
 ```
+
+[![make.fun · u-nimble-badger-76-7130-wrong-century-the-time-03c7da36](https://make.fun/badge/u-nimble-badger-76-7130-wrong-century-the-time-03c7da36.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-wrong-century-the-time-03c7da36?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-badger-76-7130-wrong-century-the-time-03c7da36)
+[![rank](https://make.fun/badge/u-nimble-badger-76-7130-wrong-century-the-time-03c7da36/ibayhaqi/wrong-century/rank.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-wrong-century-the-time-03c7da36/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-badger-76-7130-wrong-century-the-time-03c7da36)
+[![reward](https://make.fun/badge/u-nimble-badger-76-7130-wrong-century-the-time-03c7da36/ibayhaqi/wrong-century/reward.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-wrong-century-the-time-03c7da36?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-badger-76-7130-wrong-century-the-time-03c7da36)
